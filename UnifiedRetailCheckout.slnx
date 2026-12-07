@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/UnifiedCheckout.Api/UnifiedCheckout.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/UnifiedCheckout.Tests/UnifiedCheckout.Tests.csproj" />
+  </Folder>
+</Solution>

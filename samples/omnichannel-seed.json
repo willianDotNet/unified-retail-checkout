@@ -1,0 +1,45 @@
+{
+  "retailer": "Rede Meridiano",
+  "stores": [
+    { "id": "SP-PAULISTA", "name": "Loja Paulista", "city": "São Paulo", "supportsWebPickup": true, "supportsPos": true },
+    { "id": "BH-SAVASSI", "name": "Loja Savassi", "city": "Belo Horizonte", "supportsWebPickup": true, "supportsPos": true },
+    { "id": "WEB-CD", "name": "CD Central Web", "city": "Jundiaí", "supportsWebPickup": false, "supportsPos": false }
+  ],
+  "coupons": [
+    { "code": "MERIDIANO10", "discount": "10% sobre subtotal pós-itens" },
+    { "code": "BEMVINDO15", "discount": "15% sobre subtotal pós-itens" },
+    { "code": "VIP20", "discount": "20% sobre subtotal pós-itens (mínimo R$ 500,00)" }
+  ],
+  "exampleRequests": {
+    "webCheckout": {
+      "channel": "Web",
+      "storeId": "SP-PAULISTA",
+      "customerName": "Mariana Costa",
+      "couponCode": "MERIDIANO10",
+      "items": [
+        { "sku": "MRD-FONE-01", "quantity": 3 },
+        { "sku": "MRD-GARR-04", "quantity": 1 }
+      ]
+    },
+    "posCheckout": {
+      "channel": "Pos",
+      "storeId": "SP-PAULISTA",
+      "operatorId": "OP-PAULA-04",
+      "customerName": "Balcão Presencial",
+      "couponCode": "MERIDIANO10",
+      "items": [
+        { "sku": "MRD-FONE-01", "quantity": 3 },
+        { "sku": "MRD-GARR-04", "quantity": 1 }
+      ]
+    },
+    "legacyAdapterPosPayload": {
+      "terminal_id": "PDV-BALCAO-01",
+      "operator_code": "OP-PAULA-04",
+      "store_code": "SP-PAULISTA",
+      "promo_code": "MERIDIANO10",
+      "items": [
+        { "sku_code": "MRD-FONE-01", "qty": 3 }
+      ]
+    }
+  }
+}
